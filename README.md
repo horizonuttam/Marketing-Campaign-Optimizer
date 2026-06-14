@@ -1,12 +1,12 @@
 # Public Campaign Optimization (Python package)
 
-This repository provides a Python package implementing a public campaign media-selection optimisation model, with a Streamlit UI. The package helps users to download the repositoy and directly run the application on their system by using command on terminal : 
+This repository provides a Python package that implements a public campaign media-selection optimisation model with a Streamlit UI. The package helps users to download the repository and directly run the application on their system by using a command on the terminal : 
 
 streamlit run public_cam_optimization/ui.py
 
-The package gives users flexibility to change the variables related to media type "Perception quality", "Cost", "Reach" depending on the loaction on which the advertisement need to be done, both in media-data.csv and during application run.
+The package gives users flexibility to change the variables related to media type "Perception quality", "Cost", "Reach", depending on the location where the advertisement needs to be done, both in media-data.csv and during application run.
 
-Read more about backgroud research and optimization model in "Report_Optmization" as attached in the repository.
+Read more about background research and optimization model in "Report_Optmization" as attached in the repository.
 
 Quickstart
 
@@ -35,8 +35,8 @@ Notes
 
 # More about Pulp
 
-PuLP is an linear and mixed integer programming modeler written in Python. With PuLP, it is simple to create MILP optimisation problems and solve them with the latest open-source (or proprietary) solvers. PuLP can generate MPS or LP files and call solvers such as GLPK, COIN-OR CLP/CBC, CPLEX, GUROBI, MOSEK, XPRESS, CHOCO, MIPCL, HiGHS, SCIP/FSCIP.
+PuLP is a linear and mixed integer programming modeler written in Python. With PuLP, it is simple to create MILP optimisation problems and solve them with the latest open-source (or proprietary) solvers. PuLP can generate MPS or LP files and call solvers such as GLPK, COIN-OR CLP/CBC, CPLEX, GUROBI, MOSEK, XPRESS, CHOCO, MIPCL, HiGHS, SCIP/FSCIP.
 
-reference : https://pypi.org/project/PuLP/
+reference: https://pypi.org/project/PuLP/
 
 
