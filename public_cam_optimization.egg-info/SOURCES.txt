@@ -1,0 +1,12 @@
+README.md
+setup.py
+public_cam_optimization/__init__.py
+public_cam_optimization/data.py
+public_cam_optimization/model.py
+public_cam_optimization/optimizer.py
+public_cam_optimization/ui.py
+public_cam_optimization.egg-info/PKG-INFO
+public_cam_optimization.egg-info/SOURCES.txt
+public_cam_optimization.egg-info/dependency_links.txt
+public_cam_optimization.egg-info/requires.txt
+public_cam_optimization.egg-info/top_level.txt
